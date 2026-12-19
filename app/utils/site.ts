@@ -4,7 +4,7 @@
 export type Lang = 'en' | 'pt'
 
 export const site = {
-  url: 'https://guilhermediniz.dev.br',
+  url: 'https://gdiniz.tech',
   name: 'Guilherme Lau',
   sameAs: [
     'https://www.linkedin.com/in/guilhermedinizl/',

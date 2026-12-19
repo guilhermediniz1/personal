@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://guilhermediniz.dev.br/sitemap.xml
+Sitemap: https://gdiniz.tech/sitemap.xml

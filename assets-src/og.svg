@@ -1,15 +1,10 @@
 <!-- fonte da og image (public/og.png). para gerar: rsvg-convert -w 1200 -h 630 assets-src/og.svg -o public/og.png -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <rect width="1200" height="630" fill="#fff"/>
-  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#000" stroke-width="2"/>
-  <g transform="translate(100 100) scale(3.5)" fill="none" stroke="#000" stroke-width="3.5">
-    <circle cx="14.5" cy="13" r="6"/>
-    <path d="M20.5 6v15a6 6 0 0 1-6 6H9"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="100" y="280" font-size="84" font-weight="500" letter-spacing="-2" fill="#000">guilherme lau</text>
+    <text x="100" y="345" font-size="38" fill="#6b6b6b">software engineer — web, java, vue, ai and agents</text>
+    <text x="100" y="470" font-size="28" fill="#6b6b6b">gdiniz.tech</text>
   </g>
-  <g font-family="Inter, Arial, sans-serif" fill="#000">
-    <text x="100" y="390" font-size="84" font-weight="500" letter-spacing="-2">guilherme lau</text>
-    <text x="100" y="455" font-size="38">software engineer — web, java, vue, ai and agents</text>
-    <text x="100" y="540" font-size="28">guilhermediniz.dev.br</text>
-  </g>
-  <rect x="100" y="550" width="282" height="6" fill="#2858aa"/>
+  <rect x="100" y="490" width="148" height="6" fill="#2858aa"/>
 </svg>
