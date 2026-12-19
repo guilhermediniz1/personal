@@ -5,7 +5,7 @@ description: "sobre mim, onde trabalho e como entrar em contato"
 
 ## sobre
 
-sou guilherme lau, engenheiro de software de bom jesus do itabapoana, rj. trabalho com web, java, vue, ia e agentes.
+sou guilherme, engenheiro de software de bom jesus do itabapoana, rj. trabalho com web, java, vue, ia e agentes.
 
 hoje trabalho na [redfox pay](https://www.redfoxpay.com.br/) e tenho minha própria empresa, a dl soluções de software.
 

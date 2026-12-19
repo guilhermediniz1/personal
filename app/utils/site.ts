@@ -5,7 +5,7 @@ export type Lang = 'en' | 'pt'
 
 export const site = {
   url: 'https://gdiniz.tech',
-  name: 'Guilherme Lau',
+  name: 'Guilherme Diniz',
   sameAs: [
     'https://www.linkedin.com/in/guilhermedinizl/',
     'https://github.com/guilhermediniz1',
@@ -25,7 +25,7 @@ export const i18n = {
     role: 'software engineer',
     tagline: 'software engineer — web, java, vue, ai and agents',
     // a home mostra: intro + link da empresa + introEnd
-    intro: 'i\'m guilherme lau, a software engineer. i work at ',
+    intro: 'i\'m guilherme, a software engineer. i work at ',
     introEnd: ' and run my own company, dl soluções de software.',
     intro2: 'here i keep notes on technology, web development, books and ideas worth writing down.',
     services: [
@@ -46,7 +46,7 @@ export const i18n = {
     hreflang: 'pt-BR',
     role: 'engenheiro de software',
     tagline: 'engenheiro de software — web, java, vue, ia e agentes',
-    intro: 'sou guilherme lau, engenheiro de software. trabalho na ',
+    intro: 'sou guilherme, engenheiro de software. trabalho na ',
     introEnd: ' e tenho minha própria empresa, a dl soluções de software.',
     intro2: 'aqui guardo notas sobre tecnologia, desenvolvimento web, livros e ideias que valem a pena registrar.',
     services: [

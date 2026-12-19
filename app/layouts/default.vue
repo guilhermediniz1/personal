@@ -30,6 +30,6 @@ useHead(() => ({
       <slot />
     </main>
 
-    <footer class="aside pb-10">guilhermelau // {{ new Date().getFullYear() }}</footer>
+    <footer class="aside pb-10">guilherme diniz // {{ new Date().getFullYear() }}</footer>
   </div>
 </template>
