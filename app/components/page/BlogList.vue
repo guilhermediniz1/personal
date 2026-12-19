@@ -14,13 +14,13 @@ const byYear = computed(() => {
 </script>
 
 <template>
-  <div class="max-w-[65ch]">
+  <div>
     <h2 class="text-base font-medium mb-4">{{ L.t.blog }}</h2>
     <section v-for="[year, list] in byYear" :key="year" class="mb-6">
       <h3 class="font-medium">{{ year }}</h3>
       <ul class="flex flex-col">
         <li v-for="post in list" :key="post.path" class="flex gap-3">
-          <span class="aside w-20 shrink-0 pt-0.5">{{ formatDate(post.date, lang) }}</span>
+          <span class="aside w-28 shrink-0 pt-0.5">{{ formatDate(post.date, lang) }}</span>
           <NuxtLink :to="post.path">{{ post.title }}</NuxtLink>
         </li>
       </ul>

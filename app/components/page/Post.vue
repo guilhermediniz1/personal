@@ -29,7 +29,7 @@ useHead({
 
 <template>
   <article v-if="post">
-    <header class="mb-8 max-w-[65ch]">
+    <header class="mb-8">
       <h2 class="text-2xl font-medium">{{ post.title }}</h2>
       <p class="aside mt-1">{{ formatDate(post.date, lang) }}</p>
     </header>

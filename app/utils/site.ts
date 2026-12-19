@@ -36,7 +36,7 @@ export const i18n = {
     t: {
       home: 'home', blog: 'blog', about: 'about', services: 'services',
       recent: 'recent posts', latest: 'latest posts', photos: 'photos', archive: 'archive', all: 'all',
-      more: 'more posts →', none: 'no posts yet.', me: 'me, 2026', photoOf: 'photo of guilherme lau',
+      more: 'more posts →', none: 'no posts yet.',
       notFound: 'page not found', switchTo: 'português',
     },
     months: ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'],
@@ -57,7 +57,7 @@ export const i18n = {
     t: {
       home: 'início', blog: 'blog', about: 'sobre', services: 'serviços',
       recent: 'posts recentes', latest: 'últimos posts', photos: 'fotos', archive: 'arquivo', all: 'todos',
-      more: 'mais posts →', none: 'nenhum post ainda.', me: 'eu, 2026', photoOf: 'foto de guilherme lau',
+      more: 'mais posts →', none: 'nenhum post ainda.',
       notFound: 'página não encontrada', switchTo: 'english',
     },
     months: ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'],

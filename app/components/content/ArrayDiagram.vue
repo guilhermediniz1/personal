@@ -39,14 +39,14 @@ const cells = computed(() => props.values.map((v, i) => {
 .col { display: flex; flex-direction: column; align-items: stretch; text-align: center; }
 .idx { padding-bottom: .25rem; }
 .cell {
-  border: 1px solid var(--rule); margin-left: -1px;
+  border: 1px solid #000; margin-left: -1px;
   padding: 1.25rem .5rem; font-weight: 600;
 }
 .col:first-child .cell { margin-left: 0; }
-.cell.empty { color: var(--red); font-weight: 400; }
+.cell.empty { color: var(--accent); font-weight: 400; }
 .addr { padding-top: .35rem; font-size: .75rem; }
 .dec { padding-top: 0; }
 .on .idx, .on .addr { font-weight: 700; }
-.on .cell { background: var(--yellow); }
-.on .addr { text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 3px; }
+.on .cell { background: var(--accent); color: #fff; }
+.on .addr { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 3px; }
 </style>
