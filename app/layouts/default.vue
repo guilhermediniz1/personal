@@ -4,8 +4,8 @@ const lang = computed(() => langOf(route.path))
 const L = computed(() => i18n[lang.value])
 const home = computed(() => (lang.value === 'pt' ? '/pt' : '/'))
 const nav = computed(() => lang.value === 'pt'
-  ? [{ to: '/pt', label: L.value.t.home }, { to: '/pt/blog', label: L.value.t.blog }, { to: '/pt/sobre', label: L.value.t.about }]
-  : [{ to: '/', label: L.value.t.home }, { to: '/blog', label: L.value.t.blog }, { to: '/about', label: L.value.t.about }])
+  ? [{ to: '/pt', label: L.value.t.home }, { to: '/pt/blog', label: L.value.t.blog }]
+  : [{ to: '/', label: L.value.t.home }, { to: '/blog', label: L.value.t.blog }])
 const isActive = (to: string) => (to === home.value ? (route.path.replace(/\/$/, '') || '/') === to : route.path.startsWith(to))
 
 // json-ld da pessoa em todas as páginas, com os mesmos textos de site.ts

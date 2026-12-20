@@ -46,4 +46,12 @@
   .prose img { @apply my-6; }
   .prose pre { @apply border p-4 overflow-x-auto text-sm my-6; border-color: var(--rule); }
   .prose :not(pre) > code { @apply px-1 text-sm; background-color: color-mix(in srgb, var(--accent) 18%, #fff); }
+  .prose table { @apply w-full text-sm my-6; border-collapse: collapse; display: block; overflow-x: auto; }
+  .prose th,
+  .prose td { @apply py-2 pr-3 text-left whitespace-nowrap; border-bottom: 1px solid var(--rule); }
+  .prose th { @apply font-medium; }
+  .prose th:last-child,
+  .prose td:last-child { @apply pr-0; }
+  .prose td:not(:first-child),
+  .prose th:not(:first-child) { @apply text-right; }
 }

@@ -8,7 +8,7 @@ const { data: post } = await useAsyncData('post-' + path, () =>
 if (!post.value) throw createError({ statusCode: 404, statusMessage: i18n[lang].t.notFound, fatal: true })
 
 usePageSeo({ title: post.value.title, description: post.value.description, type: 'article' })
-useSeoMeta({ articlePublishedTime: post.value.date, articleAuthor: [absUrl(lang === 'pt' ? '/pt/sobre' : '/about')] })
+useSeoMeta({ articlePublishedTime: post.value.date, articleAuthor: [absUrl(lang === 'pt' ? '/pt' : '/')] })
 useHead({
   script: [{
     type: 'application/ld+json',

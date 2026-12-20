@@ -16,7 +16,6 @@ ${en.services.map(s => `- ${s.name}: ${s.description}`).join('\n')}
 ## pages
 
 - [home](${site.url}/): who i am, services and latest posts
-- [about](${absUrl('/about')}): background and contact
 - [blog](${absUrl('/blog')}): technical posts
 - [português](${absUrl('/pt')}): portuguese version of the site
 

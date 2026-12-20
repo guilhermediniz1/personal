@@ -24,7 +24,9 @@ export default defineNuxtConfig({
   // urls antigas (antes do site ter inglês) apontam para a versão nova,
   // para o google não dividir a relevância entre duas páginas iguais
   routeRules: {
-    '/sobre': { redirect: { to: '/pt/sobre', statusCode: 301 } },
+    '/about': { redirect: { to: '/', statusCode: 301 } },
+    '/pt/sobre': { redirect: { to: '/pt', statusCode: 301 } },
+    '/sobre': { redirect: { to: '/pt', statusCode: 301 } },
   },
 
   css: ['~/assets/css/main.css'],

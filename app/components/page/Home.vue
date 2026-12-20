@@ -103,8 +103,8 @@ onUnmounted(() => {
 <template>
   <div>
     <h2 class="text-base font-medium">{{ site.name.toLowerCase() }} — {{ L.role }}</h2>
-    <p class="text-base mt-2">{{ L.intro }}<a :href="site.employer.url" target="_blank" rel="noopener">{{ site.employer.name.toLowerCase() }}</a>{{ L.introEnd }}</p>
-    <p class="text-base mt-2">{{ L.intro2 }}</p>
+    <p class="text-base mt-2">{{ L.intro }}</p>
+    <p class="text-base mt-2">{{ L.intro2 }}<a :href="site.employer.url" target="_blank" rel="noopener">{{ site.employer.name.toLowerCase() }}</a>{{ L.intro2End }}</p>
 
     <h2 id="services" class="font-medium text-base mt-10 mb-2">{{ L.t.services }}</h2>
     <dl class="flex flex-col gap-3">
