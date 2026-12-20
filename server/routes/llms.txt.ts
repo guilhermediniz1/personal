@@ -7,7 +7,7 @@ export default defineEventHandler(async (event) => {
   setHeader(event, 'content-type', 'text/plain; charset=utf-8')
   return `# ${site.name}
 
-> ${site.name} is a ${en.role} (${pt.role}) from ${site.locality}, ${site.region}, Brazil, working with web, java, vue, ai and agents. works at ${site.employer.name} (${site.employer.url}) and runs ${site.company.name}.
+> ${site.name} is a ${en.role} (${pt.role}) from ${site.locality}, ${site.region}, Brazil, working with web, java, vue, ai and agents. works at ${site.employer.name} (${site.employer.url}) and is studying machine learning as a side project.
 
 ## services
 

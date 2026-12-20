@@ -35,7 +35,7 @@ export const i18n = {
     intro:
       "i'm guilherme, a software engineer working remotely from bom jesus do itabapoana, rj, brazil. i work with web, java, vue, ai and agents.",
     intro2: "i currently work at ",
-    intro2End: " and run my own company.",
+    intro2End: " and i'm studying machine learning as a side project.",
     services: [
       {
         name: "web development",
@@ -90,7 +90,7 @@ export const i18n = {
     intro:
       "sou guilherme, engenheiro de software de bom jesus do itabapoana, rj. trabalho com web, java, vue, ia e agentes.",
     intro2: "hoje trabalho na ",
-    intro2End: " e tenho minha própria empresa.",
+    intro2End: " e estou estudando machine learning como projeto paralelo.",
     services: [
       {
         name: "desenvolvimento web",
